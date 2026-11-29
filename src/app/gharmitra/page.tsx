@@ -126,7 +126,7 @@ export default function GharMitraPage() {
     {
       step: "03",
       title: "Clear Upfront Estimates",
-      desc: "Review standardized rate cards without hidden fees or surprise on-site surcharges.",
+      desc: "Review the estimate before approving work. Independent providers set their own home visit and labour charges. / काम की मंज़ूरी से पहले अनुमान देखें। स्वतंत्र सेवा प्रदाता घर आने और श्रम का शुल्क स्वयं तय करते हैं।",
       icon: CreditCard,
     },
     {
@@ -451,6 +451,22 @@ export default function GharMitraPage() {
             >
               Back to Home
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* 7. LEGAL DRAFT LINKS */}
+      <section aria-labelledby="gharmitra-legal-links" className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 sm:p-8">
+          <div className="mb-5 space-y-1">
+            <div className="text-xs font-mono font-semibold uppercase tracking-wider text-emerald-400">Legal &amp; Support • कानूनी जानकारी</div>
+            <h2 id="gharmitra-legal-links" className="text-xl font-extrabold text-white font-heading sm:text-2xl">GharMitra Legal Drafts</h2>
+            <p className="text-xs leading-relaxed text-slate-400 sm:text-sm">Bilingual drafts pending authorized owner review and confirmation against actual app behaviour. / वास्तविक ऐप व्यवहार की पुष्टि और अधिकृत स्वामी की समीक्षा लंबित है।</p>
+          </div>
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+            <Link href="/gharmitra/privacy-policy" className="rounded-xl border border-slate-700 bg-slate-950/80 p-4 text-sm font-semibold text-slate-200 transition-colors hover:border-emerald-500/60 hover:text-emerald-300">Privacy Policy<br /><span className="text-xs font-normal text-slate-400">गोपनीयता नीति</span></Link>
+            <Link href="/gharmitra/terms" className="rounded-xl border border-slate-700 bg-slate-950/80 p-4 text-sm font-semibold text-slate-200 transition-colors hover:border-emerald-500/60 hover:text-emerald-300">Terms &amp; Conditions<br /><span className="text-xs font-normal text-slate-400">नियम और शर्तें</span></Link>
+            <Link href="/gharmitra/account-deletion" className="rounded-xl border border-slate-700 bg-slate-950/80 p-4 text-sm font-semibold text-slate-200 transition-colors hover:border-emerald-500/60 hover:text-emerald-300">Account Deletion<br /><span className="text-xs font-normal text-slate-400">खाता हटाना</span></Link>
           </div>
         </div>
       </section>
