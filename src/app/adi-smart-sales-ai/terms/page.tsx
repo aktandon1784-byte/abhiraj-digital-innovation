@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AdiLegalLayout, B, Email, P, Pending, UL, type AdiSection } from "@/components/adi-smart-sales/AdiLegalLayout";
+import { AdiLegalLayout, B, Email, P, UL, type AdiSection } from "@/components/adi-smart-sales/AdiLegalLayout";
 import { ADI_APP, ADI_PAGES, adiPageMetadata } from "@/lib/adiSmartSales";
 
 export const metadata = adiPageMetadata(
@@ -129,7 +129,22 @@ const sections: AdiSection[] = [
     title: "12. Disclaimers and limitation of liability",
     children: <>
       <P>To the extent permitted by law, the Service is provided &ldquo;as is&rdquo; and &ldquo;as available&rdquo;, without warranties that it will be uninterrupted, error-free or fit for a particular purpose. It depends on third-party platforms such as Meta and AI providers that we do not control.</P>
-      <P>To the extent permitted by law, we are not liable for indirect, incidental, special or consequential losses, or for loss of profits, revenue, data or goodwill, or for advertising spend you approved. Our total liability for any claim relating to the Service is limited to <Pending>liability cap, for example fees paid in a set period</Pending>. Nothing in these Terms limits liability that cannot be limited under Indian law.</P>
+      <P>To the extent permitted by law, we are not liable for indirect, incidental, special or consequential losses, or for loss of profits, revenue, data or goodwill, or for advertising spend that you approved.</P>
+      <P>To the extent permitted by law, our total aggregate liability to each customer for all claims relating to the Service is limited to:</P>
+      <UL items={[
+        <>during the free pilot: <B>INR 5,000</B>;</>,
+        <>once you are on a paid subscription: <B>INR 5,000 or the subscription fees you actually paid in the three months before the claim arose, whichever is higher</B>.</>,
+      ]} />
+      <P>These limits do not apply to liability for:</P>
+      <UL items={[
+        "fraud or fraudulent misrepresentation;",
+        "wilful misconduct;",
+        "gross negligence;",
+        "our liability under applicable data protection law;",
+        "advertising spend that you did not authorise and that was caused by our own actions or a failure of our systems;",
+        "any other liability that cannot lawfully be limited or excluded.",
+      ]} />
+      <P>Nothing in these Terms takes away any mandatory statutory right or legal remedy you have under Indian law.</P>
     </>,
   },
   {
