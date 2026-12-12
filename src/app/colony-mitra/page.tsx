@@ -152,6 +152,38 @@ export default function ColonyMitraPage() {
         </div>
       </section>
 
+      {/* Promo video */}
+      <section id="video" className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
+        <h2 className="text-3xl sm:text-4xl font-extrabold text-white">30 सेकंड में देखें कॉलोनी मित्र</h2>
+        <p className="text-slate-400 mt-2 mb-6 text-lg">छोटा सा वीडियो, हिंदी सबटाइटल के साथ।</p>
+        <div className="rounded-2xl p-1 bg-gradient-to-b from-blue-500/30 via-slate-800/40 to-slate-900 border border-slate-800/80 shadow-2xl shadow-blue-950/60">
+          <div className="rounded-[15px] overflow-hidden bg-[#0A101D] aspect-video">
+            <video
+              className="w-full h-full block object-contain bg-black"
+              controls
+              playsInline
+              preload="metadata"
+              poster={colonyMitra.promoVideo.poster}
+              aria-label="कॉलोनी मित्र ऐप का 30 सेकंड का प्रचार वीडियो"
+            >
+              <source src={colonyMitra.promoVideo.src} type="video/mp4" />
+              <track
+                kind="subtitles"
+                src={colonyMitra.promoVideo.subtitlesHi}
+                srcLang="hi"
+                label="हिंदी"
+                default
+              />
+              आपका ब्राउज़र यह वीडियो नहीं चला सकता।{" "}
+              <a href={colonyMitra.promoVideo.src} className="text-blue-400 underline">
+                वीडियो डाउनलोड करें
+              </a>
+              ।
+            </video>
+          </div>
+        </div>
+      </section>
+
       {/* Features */}
       <section id="features" className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
         <h2 className="text-3xl sm:text-4xl font-extrabold text-white">एक ऐप, कॉलोनी के सारे काम</h2>
