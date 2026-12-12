@@ -57,7 +57,7 @@ const sections: AdiSection[] = [
         "To generate AI-assisted suggested replies, automated replies that the business has enabled, conversation summaries and lead classifications (see section 4).",
         "To create and update lead records and follow-up reminders for the business.",
         "To show business users analytics about their conversations and their own advertising performance.",
-        "To prepare advertising recommendations for a business user to review. Advertising actions are carried out only with explicit human approval (see section 5).",
+        "To prepare advertising analytics, recommendations and draft ad content for a business user to review. Advertising actions are carried out only with explicit human approval (see section 5).",
         "To provide support, respond to requests, and send service and security notices to business users.",
         "To maintain, secure and troubleshoot the Service, prevent misuse, and comply with legal obligations and Meta platform rules.",
       ]} />
@@ -70,8 +70,10 @@ const sections: AdiSection[] = [
     children: <>
       <P>The Service uses AI language models to help businesses respond to customers. To do this, the text of a conversation (and relevant business information, such as product details or FAQs) is sent to an AI model, which returns a suggested reply, a summary or a lead classification.</P>
       <UL items={[
-        <>AI provider: <B>OpenAI</B>, through its API. OpenAI acts as our service provider, processes data on our instructions and may process it outside India, including in the United States.</>,
-        <>Under OpenAI&rsquo;s API data policy, data sent through the API is not used to train OpenAI&rsquo;s models unless the customer opts in. We have not opted in. <Pending>confirm data sharing for training is off in the OpenAI organisation settings</Pending></>,
+        <>AI provider: we use the <B>OpenAI API</B>. OpenAI is a third-party service provider that processes data on our instructions and may process it outside India, including in the United States. OpenAI does not own, operate or endorse {ADI_APP.name}.</>,
+        <>Training: OpenAI states that data sent through its API is not used to train its models unless the customer opts in. Our policy is not to share customer messages, personal information, business data or conversation history with OpenAI for model training. <Pending>verification that every optional data-sharing setting in the OpenAI organisation is disabled</Pending></>,
+        <>OpenAI&rsquo;s own retention: separately from training, OpenAI states that it may keep API inputs and outputs for up to 30 days to monitor for abuse, unless the law requires longer. <Pending>whether the Service stores conversation state at OpenAI (for example stored responses or threads), or sends only stateless requests</Pending></>,
+        "We send OpenAI only the conversation text and business information needed for the task, not passwords, access tokens or payment details.",
         "AI output can be wrong, incomplete or inappropriate. Businesses can review AI suggestions before sending, and businesses that enable automated replies remain responsible for them. Customers can ask to speak to a person at any time.",
         "AI is not used to make decisions that produce legal or similarly significant effects about a customer.",
         "Where required by Meta or WhatsApp policies or by law, businesses must tell customers when they are talking to an automated system.",
@@ -82,7 +84,14 @@ const sections: AdiSection[] = [
     id: "advertising",
     title: "5. Advertising data and human control",
     children: <>
-      <P>If a business user connects a Meta ad account, the Service reads campaign data and performance insights so the business can see results and receive suggestions. The Service is designed so that creating, publishing, pausing or editing ads, and setting or changing budgets or spending, happen only after an authorised person at the business explicitly approves that specific action. Advertising charges are billed by Meta to the business&rsquo;s own ad account; we do not hold advertising funds.</P>
+      <P>If a business user connects a Meta ad account, the Service reads campaign data and performance insights so the business can see results. AI may provide analytics, recommendations and draft advertising content. AI does <B>not</B> on its own:</P>
+      <UL items={[
+        "create or publish paid advertisements;",
+        "increase advertising budgets or modify campaign spending;",
+        "initiate advertising payments;",
+        "activate or reactivate paid campaigns.",
+      ]} />
+      <P>Each of these actions happens only after an authorised person at the business explicitly approves that specific action. Advertising charges are billed by Meta to the business&rsquo;s own ad account; we do not hold advertising funds.</P>
       <P>Ad insights are used only to provide reports and recommendations to that business. We do not combine one business&rsquo;s ad data with another&rsquo;s or share it with other businesses.</P>
     </>,
   },

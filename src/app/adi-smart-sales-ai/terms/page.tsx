@@ -23,7 +23,7 @@ const sections: AdiSection[] = [
     id: "service",
     title: "2. The Service",
     children: <>
-      <P>The Service helps businesses manage customer conversations on Facebook Messenger, Instagram and WhatsApp Business; suggest or send AI-assisted replies; organise leads; and view analytics and advertising performance with recommendations. Features may be added, changed or withdrawn, and some features may be in development or offered as a pilot. The Service is not affiliated with, endorsed by or sponsored by Meta Platforms, Inc. or WhatsApp LLC.</P>
+      <P>The Service helps businesses manage customer conversations on Facebook Messenger, Instagram and WhatsApp Business; suggest or send AI-assisted replies; organise leads; and view analytics and advertising performance with recommendations. Features may be added, changed or withdrawn, and some features may be in development or offered as a pilot. AI features use the OpenAI API as a third-party service provider. The Service is not owned, operated, endorsed or sponsored by Meta Platforms, Inc., WhatsApp LLC or OpenAI.</P>
     </>,
   },
   {
@@ -88,7 +88,8 @@ const sections: AdiSection[] = [
     children: <>
       <P>Advertising operations, budgets and spending remain under your explicit human control:</P>
       <UL items={[
-        "The Service may show insights and recommend changes, but it will not create, publish, edit, pause or delete ads, or set, raise or move budgets or spending, unless an authorised person on your account explicitly approves that specific action at the time.",
+        "AI may provide analytics, recommendations and draft advertising content.",
+        "AI will not independently create or publish paid ads, increase budgets, modify campaign spending, initiate advertising payments, or activate or reactivate paid campaigns. The Service also will not edit, pause or delete ads. Each such action happens only when an authorised person on your account explicitly approves that specific action at the time.",
         "Approval of one action does not authorise any other or future action. The Service does not run automatic or rule-based spending changes without your separate approval for each change.",
         "You are responsible for reviewing each action before approving it, for your ads complying with Meta's Advertising Standards and the law, and for all charges billed by Meta to your ad account.",
         "We do not hold or pay advertising funds on your behalf.",

@@ -101,6 +101,7 @@ const sections: AdiSection[] = [
       <UL items={[
         "Meta (Facebook, Instagram, WhatsApp) keeps its own copy of your messages and account data. To delete those, use Meta's or WhatsApp's own tools, such as deleting a conversation or your account in the app.",
         "A business you chatted with may have copied your details into its own systems. Please also contact that business directly.",
+        "Our AI provider, OpenAI, states that it may keep API inputs and outputs for up to 30 days for abuse monitoring, after which they are deleted under OpenAI's policy unless the law requires longer. We cannot shorten that period for individual requests.",
       ]} />
     </>,
   },
