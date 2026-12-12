@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AdiLegalLayout, B, Email, H3, P, Pending, UL, type AdiSection } from "@/components/adi-smart-sales/AdiLegalLayout";
+import { AdiLegalLayout, B, Email, H3, P, UL, type AdiSection } from "@/components/adi-smart-sales/AdiLegalLayout";
 import { ADI_APP, ADI_PAGES, adiPageMetadata } from "@/lib/adiSmartSales";
 
 export const metadata = adiPageMetadata(
@@ -71,7 +71,7 @@ const sections: AdiSection[] = [
       <P>The Service uses AI language models to help businesses respond to customers. To do this, the text of a conversation (and relevant business information, such as product details or FAQs) is sent to an AI model, which returns a suggested reply, a summary or a lead classification.</P>
       <UL items={[
         <>AI provider: we use the <B>OpenAI API</B>. OpenAI is a third-party service provider that processes data on our instructions and may process it outside India, including in the United States. OpenAI does not own, operate or endorse {ADI_APP.name}.</>,
-        <>Training: OpenAI states that data sent through its API is not used to train its models unless the customer opts in. Our policy is not to share customer messages, personal information, business data or conversation history with OpenAI for model training. <Pending>verification that every optional data-sharing setting in the OpenAI organisation is disabled</Pending></>,
+        <>Training: OpenAI states that data sent through its API is not used to train its models unless the customer opts in. Our policy is not to share customer messages, personal information, business data or conversation history with OpenAI for model training, and the optional data-sharing settings in our OpenAI organisation (sharing of API inputs and outputs, model feedback, and evaluation and fine-tuning data) are turned off.</>,
         <>OpenAI&rsquo;s own retention: separately from training, OpenAI states that it may keep API inputs and outputs for up to 30 days to monitor for abuse, unless the law requires longer. Our policy is to ask OpenAI not to store conversation state (the &ldquo;store=false&rdquo; option) wherever the API supports it. This does not remove OpenAI&rsquo;s abuse-monitoring retention, and it is not the same as zero data retention.</>,
         "We minimise what we send to OpenAI: only the conversation text and business information needed for the task, never passwords, access tokens or payment details.",
         "AI output can be wrong, incomplete or inappropriate. Businesses can review AI suggestions before sending, and businesses that enable automated replies remain responsible for them. Customers can ask to speak to a person at any time.",
