@@ -13,6 +13,12 @@ export const ADI_APP = {
   name: "ADI Smart Sales AI",
   operator: "Abhiraj Digital Innovation",
   country: "India",
+  location: "Baloda Bazar, Chhattisgarh, India",
+  grievanceOfficer: "Dr. Arvind Kumar Tandon",
+  grievanceOfficerTitle: "Proprietor & Grievance Officer",
+  /** Owner-approved service levels for privacy and deletion requests. */
+  acknowledgeWithin: "3 working days",
+  completeDeletionWithin: "30 calendar days",
   email: "abhirajdigitalinnovation@gmail.com",
   basePath: "/adi-smart-sales-ai",
   /** Shown as "Last updated" on all three pages. Update whenever a policy changes. */

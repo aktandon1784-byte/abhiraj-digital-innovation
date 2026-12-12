@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AdiLegalLayout, B, Email, H3, OL, P, Pending, UL, type AdiSection } from "@/components/adi-smart-sales/AdiLegalLayout";
+import { AdiLegalLayout, B, Email, H3, OL, P, UL, type AdiSection } from "@/components/adi-smart-sales/AdiLegalLayout";
 import { ADI_APP, ADI_PAGES, adiPageMetadata } from "@/lib/adiSmartSales";
 
 export const metadata = adiPageMetadata(
@@ -63,13 +63,13 @@ const sections: AdiSection[] = [
     title: "5. What happens next",
     children: <>
       <OL items={[
-        <>We acknowledge your request and give you a reference number. <Pending>acknowledgement timeframe</Pending></>,
+        <>We acknowledge your request within {ADI_APP.acknowledgeWithin} and give you a reference number.</>,
         "We verify your identity as described above.",
         "If you are a customer of a business, we tell that business about your request, because it controls its conversations with you, and we act on it with that business as the law requires.",
         "We delete or permanently anonymise the data covered by your request from the Service's active systems, and data held by our service providers on our behalf.",
         "We email you to confirm completion, or explain any data we must keep and why.",
       ]} />
-      <P>Timeframe: <Pending>number of days to complete a verified request</Pending>. We will complete verified requests within the time required by applicable law, including the Digital Personal Data Protection Act, 2023 and its Rules.</P>
+      <P>Timeframe: we complete eligible, verified requests within <B>{ADI_APP.completeDeletionWithin}</B> of verification, subject to applicable law and the retention exceptions below. If a request is complex or involves a business we must coordinate with, we will tell you before the deadline.</P>
     </>,
   },
   {
@@ -95,7 +95,7 @@ const sections: AdiSection[] = [
         "billing, invoice, tax and accounting records required by Indian law;",
         "records needed to handle a legal claim, dispute, complaint or investigation, or to prevent fraud and abuse;",
         "a minimal record of your request and its outcome, to show we handled it;",
-        <>copies in backups, which are removed when backups are overwritten in the normal cycle and are not used in the meantime. <Pending>backup rotation period</Pending></>,
+        <>copies in backups, which are removed within 30 days when those backups are overwritten, and are not used in the meantime;</>,
       ]} />
       <H3>Data held by others</H3>
       <UL items={[
@@ -109,6 +109,7 @@ const sections: AdiSection[] = [
     id: "help",
     title: "8. Questions and grievances",
     children: <>
+      <P>Grievance Officer: <B>{ADI_APP.grievanceOfficer}</B>, {ADI_APP.grievanceOfficerTitle}.</P>
       <P>For help, or if you are unhappy with how we handled your request, email <Email subject={`${ADI_APP.name}: deletion grievance`} />. If your grievance is not resolved, you may complain to the Data Protection Board of India. See our <Link href={ADI_PAGES.privacy.href} className={link}>Privacy Policy</Link> for more about your rights.</P>
     </>,
   },

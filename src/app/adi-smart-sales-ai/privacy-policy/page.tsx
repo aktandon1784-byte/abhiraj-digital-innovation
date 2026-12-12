@@ -31,7 +31,7 @@ const sections: AdiSection[] = [
       <UL items={[
         "Name, business name, email address, phone number and login details for the Service account.",
         "Details of the business, its products or services, and any reply templates, FAQs or instructions the business provides to guide AI-assisted replies.",
-        <>Billing and payment details, if the Service is offered on a paid plan. <Pending>whether paid plans and a payment processor are used</Pending></>,
+        "The Service is currently offered as a free pilot, so we do not collect payment details. If paid plans are introduced, we will update this policy and tell business users before any charge applies.",
       ]} />
       <H3>Information received from Meta when a business connects its accounts</H3>
       <P>With the permissions a business user grants through Meta&rsquo;s login and permission screens, we may receive:</P>
@@ -72,8 +72,8 @@ const sections: AdiSection[] = [
       <UL items={[
         <>AI provider: we use the <B>OpenAI API</B>. OpenAI is a third-party service provider that processes data on our instructions and may process it outside India, including in the United States. OpenAI does not own, operate or endorse {ADI_APP.name}.</>,
         <>Training: OpenAI states that data sent through its API is not used to train its models unless the customer opts in. Our policy is not to share customer messages, personal information, business data or conversation history with OpenAI for model training. <Pending>verification that every optional data-sharing setting in the OpenAI organisation is disabled</Pending></>,
-        <>OpenAI&rsquo;s own retention: separately from training, OpenAI states that it may keep API inputs and outputs for up to 30 days to monitor for abuse, unless the law requires longer. <Pending>whether the Service stores conversation state at OpenAI (for example stored responses or threads), or sends only stateless requests</Pending></>,
-        "We send OpenAI only the conversation text and business information needed for the task, not passwords, access tokens or payment details.",
+        <>OpenAI&rsquo;s own retention: separately from training, OpenAI states that it may keep API inputs and outputs for up to 30 days to monitor for abuse, unless the law requires longer. Our policy is to ask OpenAI not to store conversation state (the &ldquo;store=false&rdquo; option) wherever the API supports it. This does not remove OpenAI&rsquo;s abuse-monitoring retention, and it is not the same as zero data retention.</>,
+        "We minimise what we send to OpenAI: only the conversation text and business information needed for the task, never passwords, access tokens or payment details.",
         "AI output can be wrong, incomplete or inappropriate. Businesses can review AI suggestions before sending, and businesses that enable automated replies remain responsible for them. Customers can ask to speak to a person at any time.",
         "AI is not used to make decisions that produce legal or similarly significant effects about a customer.",
         "Where required by Meta or WhatsApp policies or by law, businesses must tell customers when they are talking to an automated system.",
@@ -103,7 +103,7 @@ const sections: AdiSection[] = [
       <UL items={[
         <><B>With the business user</B> whose accounts a conversation or ad data belongs to.</>,
         <><B>With Meta</B> (Facebook, Instagram and WhatsApp), to send and receive messages and to read or, with approval, act on ad accounts. Meta&rsquo;s own handling of data is covered by Meta&rsquo;s and WhatsApp&rsquo;s privacy policies.</>,
-        <><B>With service providers</B> that host, store or process data for us, including our AI provider OpenAI (section 4) and cloud hosting. <Pending>list of hosting, database, email and analytics providers</Pending></>,
+        <><B>With service providers</B> that host, store or process data for us, including our AI provider OpenAI (section 4) and our hosting provider Cloudflare. If we add other providers that process personal data, such as a database or email provider, we will list them here.</>,
         <><B>For legal reasons</B>: where required by law, court order or a lawful request from a government authority in India, or to protect the rights, safety or property of users, the public or us.</>,
         <><B>In a business transfer</B>: if the Service is merged, sold or transferred, subject to this policy or a notice to users.</>,
       ]} />
@@ -114,31 +114,43 @@ const sections: AdiSection[] = [
     id: "transfers",
     title: "7. Where information is processed",
     children: <>
-      <P>We are based in {ADI_APP.country}. Meta, AI providers and other service providers may process data on servers outside India. Any such transfer will be made in line with applicable Indian law, including any restrictions notified by the Government of India. <Pending>primary data storage location and region</Pending></P>
+      <P>We are based in {ADI_APP.country}. Meta, AI providers and other service providers may process data on servers outside India. Any such transfer will be made in line with applicable Indian law, including any restrictions notified by the Government of India.</P>
+      <P>Our website is hosted on Cloudflare, whose global network may handle requests in data centres inside and outside India. We intend to keep the Service&rsquo;s main database in the Mumbai, India region. <Pending>actual database provider and region, once the database is set up</Pending> We do not claim that all processing by third parties takes place in India.</P>
     </>,
   },
   {
     id: "retention",
     title: "8. How long we keep information",
     children: <>
-      <P>We keep information only as long as needed for the purposes in this policy, to meet legal obligations, or to resolve disputes, and we delete data obtained from Meta when it is no longer needed for the Service, when the business user or Meta asks us to, or when a business disconnects its accounts, except where the law requires us to keep it.</P>
+      <P>We keep information only as long as needed for the purposes in this policy, to meet legal obligations, or to resolve disputes, and we delete data obtained from Meta when it is no longer needed for the Service, when the business user or Meta asks us to, or when a business disconnects its accounts, except where the law requires us to keep it. The periods below are maximums:</P>
       <UL items={[
-        <>Conversation messages and attachments: <Pending>retention period</Pending></>,
-        <>Lead records: <Pending>retention period</Pending></>,
-        <>Advertising data and insights: <Pending>retention period</Pending></>,
-        <>Technical and security logs: <Pending>retention period</Pending></>,
-        <>Data after a business closes its account or disconnects a Page or account: <Pending>deletion timeframe</Pending></>,
-        <>Backups: <Pending>backup rotation period</Pending></>,
-        "Billing, tax and accounting records: for the period required by Indian law.",
+        "Conversation messages and attachments: up to 12 months from the last message in the conversation.",
+        "Lead records: up to 24 months from the last activity on the lead.",
+        "Advertising data and insights: up to 24 months.",
+        "Technical and security logs: up to 90 days.",
+        <>Data of a business that closes its account or disconnects a Page or account: deleted within {ADI_APP.completeDeletionWithin}, except as below.</>,
+        "Backups: deleted copies may remain in backups for up to 30 days until those backups are overwritten; backups are not used for any other purpose in the meantime.",
       ]} />
+      <P>We keep data for a shorter time where a business deletes it earlier, or where the law or Meta&rsquo;s policies require it. We may keep limited data longer only where the law requires it (for example tax and accounting records), or to handle a legal claim, dispute, fraud or security investigation, and only for as long as that need lasts.</P>
     </>,
   },
   {
     id: "security",
     title: "9. Security",
     children: <>
-      <P>We use reasonable safeguards appropriate to the nature of the data. Communication with Meta&rsquo;s platforms and with this website uses encrypted HTTPS connections. Access tokens and app secrets are treated as confidential and must never be published in web pages, source code or logs. Access to personal data is limited to people who need it to operate and support the Service.</P>
-      <P><Pending>additional controls actually in place, such as encryption of stored data, multi-factor authentication for admin access, and access logging</Pending></P>
+      <P>We use reasonable safeguards appropriate to the nature of the data.</P>
+      <H3>In place today</H3>
+      <UL items={[
+        "This website is served only over encrypted HTTPS.",
+        "Meta's and OpenAI's APIs are reached only over encrypted HTTPS connections.",
+        "No API keys, access tokens or app secrets are included in this website's public pages or source code.",
+      ]} />
+      <H3>Required by our security policy and being put in place for the Service</H3>
+      <UL items={[
+        "Two-factor authentication on all privileged accounts that support it.",
+        "Production credentials kept only in server-side secret storage, never in code, public pages or logs.",
+        "Least-privilege access: only people who need personal data to run or support the Service can reach it.",
+      ]} />
       <P>No system is completely secure. If a personal data breach occurs, we will inform affected business users, affected individuals and the authorities as required by applicable law, including the Digital Personal Data Protection Act, 2023 and its Rules.</P>
     </>,
   },
@@ -181,8 +193,8 @@ const sections: AdiSection[] = [
     id: "contact",
     title: "13. Contact and grievances",
     children: <>
-      <P>{ADI_APP.operator}, {ADI_APP.country}<br />Email: <Email subject={`${ADI_APP.name}: privacy question`} /></P>
-      <P>Grievance contact: <Pending>name or designation of the person responsible for privacy questions and grievances</Pending>. We aim to acknowledge requests promptly and to respond within the time required by applicable law.</P>
+      <P>{ADI_APP.operator}, {ADI_APP.location}<br />Email: <Email subject={`${ADI_APP.name}: privacy question`} /></P>
+      <P>Grievance Officer: <B>{ADI_APP.grievanceOfficer}</B>, {ADI_APP.grievanceOfficerTitle}, at the email above. We acknowledge grievances and privacy requests within {ADI_APP.acknowledgeWithin} and respond within the time required by applicable law.</P>
     </>,
   },
 ];

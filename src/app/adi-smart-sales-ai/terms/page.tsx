@@ -107,7 +107,7 @@ const sections: AdiSection[] = [
     id: "fees",
     title: "9. Fees",
     children: <>
-      <P>Any fees, plans, billing cycles, taxes and refund terms will be shown to you before you buy or agreed with you in writing. <Pending>pricing model and refund terms</Pending> Fees for the Service are separate from advertising charges billed by Meta.</P>
+      <P>The Service is currently offered as a <B>free pilot</B>. We will not charge subscription fees without telling you the price, billing terms and refund terms in advance and getting your agreement. Charges from third parties, such as Meta advertising charges or WhatsApp conversation charges billed by Meta or its partners, are separate from the Service and are your responsibility.</P>
     </>,
   },
   {
@@ -143,7 +143,7 @@ const sections: AdiSection[] = [
     id: "law",
     title: "14. Governing law and disputes",
     children: <>
-      <P>These Terms are governed by the laws of India. We will first try to resolve any dispute informally through the contact below. Courts at <Pending>city for exclusive jurisdiction</Pending>, India, will have jurisdiction, subject to any consumer rights you have under Indian law.</P>
+      <P>These Terms are governed by the laws of India. We will first try to resolve any dispute informally through the contact below. Subject to any mandatory rights you have under applicable law, the courts of competent jurisdiction at Baloda Bazar, Chhattisgarh, India will have jurisdiction.</P>
     </>,
   },
   {
@@ -157,7 +157,8 @@ const sections: AdiSection[] = [
     id: "contact",
     title: "16. Contact",
     children: <>
-      <P>{ADI_APP.operator}, {ADI_APP.country}<br />Email: <Email subject={`${ADI_APP.name}: terms question`} /></P>
+      <P>{ADI_APP.operator}, {ADI_APP.location}<br />Email: <Email subject={`${ADI_APP.name}: terms question`} /></P>
+      <P>Grievance Officer: {ADI_APP.grievanceOfficer}, {ADI_APP.grievanceOfficerTitle}</P>
     </>,
   },
 ];
