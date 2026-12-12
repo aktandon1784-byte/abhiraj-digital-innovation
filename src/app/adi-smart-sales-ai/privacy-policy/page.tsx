@@ -115,7 +115,7 @@ const sections: AdiSection[] = [
     title: "7. Where information is processed",
     children: <>
       <P>We are based in {ADI_APP.country}. Meta, AI providers and other service providers may process data on servers outside India. Any such transfer will be made in line with applicable Indian law, including any restrictions notified by the Government of India.</P>
-      <P>Our website is hosted on Cloudflare, whose global network may handle requests in data centres inside and outside India. We intend to keep the Service&rsquo;s main database in the Mumbai, India region. <Pending>actual database provider and region, once the database is set up</Pending> We do not claim that all processing by third parties takes place in India.</P>
+      <P>Our website is hosted on Cloudflare, whose global network may handle requests in data centres inside and outside India. The Service&rsquo;s main database is planned for the Mumbai, India region. That database has not been set up yet, so this describes our intended arrangement, not where data is stored today; we will update this policy once it is in use. We do not claim that all processing by third parties takes place in India.</P>
     </>,
   },
   {
