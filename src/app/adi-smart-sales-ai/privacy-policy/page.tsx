@@ -70,8 +70,8 @@ const sections: AdiSection[] = [
     children: <>
       <P>The Service uses AI language models to help businesses respond to customers. To do this, the text of a conversation (and relevant business information, such as product details or FAQs) is sent to an AI model, which returns a suggested reply, a summary or a lead classification.</P>
       <UL items={[
-        <>AI models used: <Pending>name of each third-party AI model provider and where it processes data</Pending>. We use these providers as service providers to process data on our instructions.</>,
-        <>We do not permit our AI providers to use conversation data to train their general models, where the provider offers that choice. <Pending>confirm the training opt-out setting with each provider</Pending></>,
+        <>AI provider: <B>OpenAI</B>, through its API. OpenAI acts as our service provider, processes data on our instructions and may process it outside India, including in the United States.</>,
+        <>Under OpenAI&rsquo;s API data policy, data sent through the API is not used to train OpenAI&rsquo;s models unless the customer opts in. We have not opted in. <Pending>confirm data sharing for training is off in the OpenAI organisation settings</Pending></>,
         "AI output can be wrong, incomplete or inappropriate. Businesses can review AI suggestions before sending, and businesses that enable automated replies remain responsible for them. Customers can ask to speak to a person at any time.",
         "AI is not used to make decisions that produce legal or similarly significant effects about a customer.",
         "Where required by Meta or WhatsApp policies or by law, businesses must tell customers when they are talking to an automated system.",
@@ -94,7 +94,7 @@ const sections: AdiSection[] = [
       <UL items={[
         <><B>With the business user</B> whose accounts a conversation or ad data belongs to.</>,
         <><B>With Meta</B> (Facebook, Instagram and WhatsApp), to send and receive messages and to read or, with approval, act on ad accounts. Meta&rsquo;s own handling of data is covered by Meta&rsquo;s and WhatsApp&rsquo;s privacy policies.</>,
-        <><B>With service providers</B> that host, store or process data for us, including AI model providers (section 4) and cloud hosting. <Pending>list of hosting, database, email and analytics providers</Pending></>,
+        <><B>With service providers</B> that host, store or process data for us, including our AI provider OpenAI (section 4) and cloud hosting. <Pending>list of hosting, database, email and analytics providers</Pending></>,
         <><B>For legal reasons</B>: where required by law, court order or a lawful request from a government authority in India, or to protect the rights, safety or property of users, the public or us.</>,
         <><B>In a business transfer</B>: if the Service is merged, sold or transferred, subject to this policy or a notice to users.</>,
       ]} />
