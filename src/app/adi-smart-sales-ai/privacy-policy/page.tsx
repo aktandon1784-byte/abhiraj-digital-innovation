@@ -142,7 +142,7 @@ const sections: AdiSection[] = [
       <H3>In place today</H3>
       <UL items={[
         "This website is served only over encrypted HTTPS.",
-        "Meta's and OpenAI's APIs are reached only over encrypted HTTPS connections.",
+        "Meta's and OpenAI's APIs accept only encrypted HTTPS connections, so data the Service exchanges with them is encrypted in transit.",
         "No API keys, access tokens or app secrets are included in this website's public pages or source code.",
       ]} />
       <H3>Required by our security policy and being put in place for the Service</H3>
