@@ -13,7 +13,7 @@ import {
 
 export function HeroDevicesMockup() {
   return (
-    <div className="relative w-full max-w-[620px] lg:max-w-[640px] h-[340px] lg:h-[360px] flex items-center select-none overflow-visible mx-auto lg:mr-2 scale-[0.82] sm:scale-95 lg:scale-100 origin-center lg:origin-right transition-transform">
+    <div className="relative w-full max-w-[620px] lg:max-w-[640px] h-[340px] lg:h-[360px] flex items-center select-none overflow-visible mx-auto lg:mr-2 scale-[0.72] min-[400px]:scale-[0.82] sm:scale-95 lg:scale-100 origin-center lg:origin-right transition-transform">
       {/* Ambient Blue Glow in Background */}
       <div
         className="absolute top-1/2 left-[42%] -translate-x-1/2 -translate-y-1/2 w-[460px] h-[260px] bg-blue-600/20 blur-[80px] rounded-full pointer-events-none"

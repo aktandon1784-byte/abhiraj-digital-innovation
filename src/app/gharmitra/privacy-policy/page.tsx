@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
+import { unlistedPageSeo } from "@/lib/seo";
 import { GharMitraLegalLayout, LegalList, LegalParagraph, type LegalSection } from "@/components/gharmitra/GharMitraLegalLayout";
 
 export const metadata: Metadata = {
-  title: "GharMitra Privacy Policy Draft | Abhiraj Digital Innovation",
+  // The root layout's title template already appends " | Abhiraj Digital Innovation".
+  title: "GharMitra Privacy Policy Draft",
   description: "Bilingual draft privacy policy for the planned GharMitra home services marketplace.",
+  ...unlistedPageSeo("/gharmitra/privacy-policy", { title: "GharMitra Privacy Policy Draft | GharMitra (घर मित्र)", description: "Bilingual draft privacy policy for the planned GharMitra home services marketplace." }),
 };
 
 const sections: LegalSection[] = [

@@ -15,9 +15,11 @@
   --color-text-secondary: #94A3B8;
   --color-text-muted: #64748B;
 
-  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-heading: var(--font-plus-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-mono: var(--font-jetbrains-mono), monospace;
+  /* --font-devanagari (Noto Sans Devanagari) only covers Hindi characters, so Latin text keeps
+     Inter / Plus Jakarta while Hindi gets one consistent, properly shaped font on every device. */
+  --font-sans: var(--font-inter), var(--font-devanagari), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-heading: var(--font-plus-jakarta), var(--font-devanagari), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), var(--font-devanagari), monospace;
 }
 
 :root {

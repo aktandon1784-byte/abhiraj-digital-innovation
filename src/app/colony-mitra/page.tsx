@@ -1,6 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
-import { canonicalUrl, SITE_NAME } from "@/lib/seo";
+import { canonicalUrl, OG_IMAGE, OG_LOCALE, SITE_NAME } from "@/lib/seo";
 import Link from "next/link";
 import {
   Building2,
@@ -38,7 +38,10 @@ export const metadata: Metadata = {
       "A centralized digital platform designed to simplify residential society coordination, resident directories, and community operations.",
     url: canonicalUrl("/colony-mitra"),
     siteName: SITE_NAME,
+    locale: OG_LOCALE,
+    alternateLocale: ["hi_IN"],
     type: "website",
+    images: [OG_IMAGE],
   },
   alternates: { canonical: canonicalUrl("/colony-mitra") },
 };
