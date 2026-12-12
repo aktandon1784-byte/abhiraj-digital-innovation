@@ -42,7 +42,7 @@ export function GharMitraLegalLayout({
           </div>
           <div className="space-y-2">
             <h1 className="font-heading text-3xl font-extrabold tracking-tight text-white sm:text-5xl">{title}</h1>
-            <p className="text-xl font-semibold text-emerald-400">{hindiTitle}</p>
+            <p lang="hi" className="text-xl font-semibold text-emerald-400">{hindiTitle}</p>
           </div>
           <p className="max-w-3xl text-sm leading-relaxed text-slate-300 sm:text-base">{description}</p>
           <div className="rounded-2xl border border-amber-500/40 bg-amber-950/30 p-4 text-xs leading-relaxed text-amber-100 sm:text-sm">
@@ -62,7 +62,7 @@ export function GharMitraLegalLayout({
           {sections.map((section) => (
             <section key={section.title} className="space-y-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-5 sm:p-7">
               <h2 className="font-heading text-xl font-bold text-white sm:text-2xl">{section.title}</h2>
-              <p className="text-sm font-semibold text-emerald-400">{section.hindiTitle}</p>
+              <p lang="hi" className="text-sm font-semibold text-emerald-400">{section.hindiTitle}</p>
               <div className="space-y-3 text-sm leading-7 text-slate-300">{section.children}</div>
             </section>
           ))}

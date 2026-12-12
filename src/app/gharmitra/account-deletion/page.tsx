@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
+import { unlistedPageSeo } from "@/lib/seo";
 import { GharMitraLegalLayout, LegalList, LegalParagraph, type LegalSection } from "@/components/gharmitra/GharMitraLegalLayout";
 
 export const metadata: Metadata = {
-  title: "GharMitra Account Deletion Draft | Abhiraj Digital Innovation",
+  // The root layout's title template already appends " | Abhiraj Digital Innovation".
+  title: "GharMitra Account Deletion Draft",
   description: "Bilingual draft account deletion guidance for GharMitra customers and independent providers.",
+  ...unlistedPageSeo("/gharmitra/account-deletion", { title: "GharMitra Account Deletion Draft | GharMitra (घर मित्र)", description: "Bilingual draft account deletion guidance for GharMitra customers and independent providers." }),
 };
 
 const sections: LegalSection[] = [
