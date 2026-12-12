@@ -151,6 +151,22 @@ export function Footer() {
             </Link>
           </div>
         </div>
+
+        {/* ADI Smart Sales AI policies (linked from the Meta app settings) */}
+        <nav aria-label="ADI Smart Sales AI policies" className="pt-4 flex flex-wrap items-center justify-center sm:justify-end gap-x-4 gap-y-2 text-[11px] text-slate-500">
+          <Link href="/adi-smart-sales-ai" className="font-semibold text-slate-400 hover:text-slate-200 transition-colors">
+            ADI Smart Sales AI:
+          </Link>
+          <Link href="/adi-smart-sales-ai/privacy-policy" className="hover:text-slate-200 transition-colors">
+            Privacy Policy
+          </Link>
+          <Link href="/adi-smart-sales-ai/terms" className="hover:text-slate-200 transition-colors">
+            Terms of Service
+          </Link>
+          <Link href="/adi-smart-sales-ai/data-deletion" className="hover:text-slate-200 transition-colors">
+            Data Deletion
+          </Link>
+        </nav>
       </div>
     </footer>
   );
