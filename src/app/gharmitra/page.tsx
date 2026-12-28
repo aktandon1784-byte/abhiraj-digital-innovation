@@ -1,6 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import { pageSeo } from "@/lib/seo";
+import { GharMitraPolicyLinks } from "@/components/gharmitra/GharMitraPolicyLinks";
 import Link from "next/link";
 import {
   Home,
@@ -82,7 +83,7 @@ export default function GharMitraPage() {
       bgLight: "bg-amber-500/10",
       borderLight: "border-amber-500/30",
       textColor: "text-amber-400",
-      desc: "Rapid repair and safety inspections by trained technicians for essential utilities.",
+      desc: "Electrical repairs and safety inspections for household utilities. / घर की विद्युत व्यवस्था की मरम्मत और सुरक्षा जाँच।",
       items: [
         "Circuit Breaker, MCB & Switchboard Repair",
         "Short Circuit Detection & Concealed Wiring",
@@ -120,7 +121,7 @@ export default function GharMitraPage() {
     {
       step: "02",
       title: "Pick Date & Preferred Slot",
-      desc: "Select a convenient arrival window that fits your schedule with instant booking confirmation.",
+      desc: "Choose a preferred time. Wait for booking confirmation in the app. / पसंद का समय चुनें। ऐप में बुकिंग की पुष्टि की प्रतीक्षा करें।",
       icon: Calendar,
     },
     {
@@ -132,7 +133,7 @@ export default function GharMitraPage() {
     {
       step: "04",
       title: "Doorstep Service Delivery",
-      desc: "Trained service partner arrives equipped with appropriate tools to complete the task.",
+      desc: "Discuss the work and tools needed with your provider before service begins. / सेवा शुरू होने से पहले प्रदाता से काम और ज़रूरी उपकरणों की चर्चा करें।",
       icon: UserCheck,
     },
   ];
@@ -287,7 +288,7 @@ export default function GharMitraPage() {
                 <span>Planned Operations (Not Yet Live)</span>
               </div>
               <p className="text-slate-400">
-                Live customer bookings, technician dispatch, on-site payment gateways, and Google Play Store distribution are upcoming development milestones.
+                Public bookings, dispatch and live payments are not open. App testing is separate from public release. / सार्वजनिक बुकिंग, प्रदाता को भेजने और वास्तविक भुगतान की सुविधाएँ अभी चालू नहीं हैं। ऐप का परीक्षण सार्वजनिक रिलीज़ से अलग है।
               </p>
             </div>
           </div>
@@ -455,19 +456,14 @@ export default function GharMitraPage() {
         </div>
       </section>
 
-      {/* 7. LEGAL DRAFT LINKS */}
+      {/* 7. LEGAL LINKS */}
       <section aria-labelledby="gharmitra-legal-links" className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 sm:p-8">
           <div className="mb-5 space-y-1">
             <div className="text-xs font-mono font-semibold uppercase tracking-wider text-emerald-400">Legal &amp; Support • कानूनी जानकारी</div>
-            <h2 id="gharmitra-legal-links" className="text-xl font-extrabold text-white font-heading sm:text-2xl">GharMitra Legal Drafts</h2>
-            <p className="text-xs leading-relaxed text-slate-400 sm:text-sm">Bilingual drafts pending authorized owner review and confirmation against actual app behaviour. / वास्तविक ऐप व्यवहार की पुष्टि और अधिकृत स्वामी की समीक्षा लंबित है।</p>
+            <h2 id="gharmitra-legal-links" className="text-xl font-extrabold text-white font-heading sm:text-2xl">GharMitra Policies <span lang="hi">/ घर मित्र नीतियाँ</span></h2>
           </div>
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-            <Link href="/gharmitra/privacy-policy" className="rounded-xl border border-slate-700 bg-slate-950/80 p-4 text-sm font-semibold text-slate-200 transition-colors hover:border-emerald-500/60 hover:text-emerald-300">Privacy Policy<br /><span className="text-xs font-normal text-slate-400">गोपनीयता नीति</span></Link>
-            <Link href="/gharmitra/terms" className="rounded-xl border border-slate-700 bg-slate-950/80 p-4 text-sm font-semibold text-slate-200 transition-colors hover:border-emerald-500/60 hover:text-emerald-300">Terms &amp; Conditions<br /><span className="text-xs font-normal text-slate-400">नियम और शर्तें</span></Link>
-            <Link href="/gharmitra/account-deletion" className="rounded-xl border border-slate-700 bg-slate-950/80 p-4 text-sm font-semibold text-slate-200 transition-colors hover:border-emerald-500/60 hover:text-emerald-300">Account Deletion<br /><span className="text-xs font-normal text-slate-400">खाता हटाना</span></Link>
-          </div>
+          <GharMitraPolicyLinks />
         </div>
       </section>
     </div>
